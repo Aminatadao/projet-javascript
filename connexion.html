@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Connexion</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/connexion.js" defer></script> 
+</head>
+<body>
+  <div class="login">
+    <h3>Connexion</h3>
+    <form id="loginForm">
+      <label for="username">Nom</label>
+      <input type="text" id="username" required />
+
+      <label for="password">Mot de passe</label>
+      <input type="password" id="password" required />
+      <div id="password-rules" class="message">
+        Le mot de passe doit contenir :
+        <ul>
+          <li>8 caractères minimum</li>
+          <li>Une minuscule</li>
+          <li>Une majuscule</li>
+          <li>Un chiffre</li>
+        </ul>
+      </div>
+      <button type="submit">Se connecter</button>
+    </form>
+    <p id="error"></p>
+  </div>
+</body>
+</html>
+

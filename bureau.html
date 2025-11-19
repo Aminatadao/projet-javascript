@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Bureau</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/bureau.js" defer></script> 
+</head>
+<body>
+  <h2>Mon Bureau</h2>
+  
+
+  <div class="app-icons">
+    <img src="image/calc.jpg" alt="Calculatrice" onclick="toggleCalculator()" />
+    <img src="image/todo.jpg" alt="Liste de tâches" onclick="toggleTodo()" />
+  </div>
+  
+
+  <!-- CALculatrice -->
+  <div id="calculator" class="app">
+    <input type="text" id="calcDisplay" disabled>
+    <div id="buttons"></div>
+  </div>
+
+         <!-- Liste de taches -->
+  <div id="todo" class="app">
+    <input type="text" id="taskInput" placeholder="Nouvelle tâche">
+    <button onclick="addTask()">Ajouter</button>
+    <ul id="taskList"></ul>
+  </div>
+</body>
+</html>
+
